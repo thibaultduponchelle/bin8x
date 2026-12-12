@@ -673,7 +673,7 @@ void help(char *name, int ret)
         "\033[01mOptions:\033[0m\n"
         "\t-i   or -input        specify inputfile, use it with -o (and possibly -n)\n"
         "\t-o   or -output       specify outputfile ([binfile].8xp if none given)\n"
-        "\t-n   or -calcname     specify filename on calculator ([BINFILE] if none given)\n"
+        "\t-n   or -name         specify filename on calculator ([BINFILE] if none given)\n"
         "\t-2   or -ti82         specify ti-82 file (CrASH(19006))\n"
         "\t-3   or -ti83         specify ti-83 file.\n"
         "\t-4   or -ti83plus     specify ti-83 plus file\n"
